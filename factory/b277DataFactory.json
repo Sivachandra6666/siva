@@ -1,0 +1,16 @@
+{
+	"name": "b277DataFactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "japaneast",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "bdc93f5f-c0a0-4084-b601-e398335dbd00",
+		"tenantId": "0f0d84be-bf15-4d5b-a8cc-ea6dd3a72e79"
+	}
+}
