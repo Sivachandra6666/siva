@@ -1,0 +1,16 @@
+{
+	"name": "projectdfsiva",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "japaneast",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2957faa4-665b-421c-9183-80e493e685ce",
+		"tenantId": "0f0d84be-bf15-4d5b-a8cc-ea6dd3a72e79"
+	}
+}
